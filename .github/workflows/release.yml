@@ -1,0 +1,22 @@
+name: Publish Windows release
+
+on:
+  push:
+    paths:
+      - 'releases/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish as a release (direct download link)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: pc-${{ github.run_number }}
+          name: PhoneChat for Windows ${{ github.run_number }}
+          files: releases/PhoneChat-Setup.exe
