@@ -1,4 +1,4 @@
-name: Publish Windows release
+name: Publish PC release
 
 on:
   push:
@@ -14,9 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Publish as a release (direct download link)
+      - name: Publish as a release (direct download links)
         uses: softprops/action-gh-release@v2
         with:
           tag_name: pc-${{ github.run_number }}
-          name: PhoneChat for Windows ${{ github.run_number }}
-          files: releases/PhoneChat-Setup.exe
+          name: PhoneChat for PC ${{ github.run_number }}
+          files: |
+            releases/PhoneChat-Setup.exe
+            releases/PhoneChat-macOS-Intel.zip
+            releases/PhoneChat-macOS-AppleSilicon.zip
+            releases/PhoneChat-Linux-x64.zip
+            releases/PhoneChat-Linux-arm64.zip
