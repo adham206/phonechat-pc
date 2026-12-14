@@ -1,0 +1,13 @@
+node_modules/
+*.log
+PhoneChat-error.log
+
+# local build output (built locally with pkg/makensis, then the finished
+# files are copied into releases/ and committed there on purpose)
+/dist/
+/dist2/
+/dist3/
+/build/
+server/dist/
+installer/PhoneChat.exe
+installer/PhoneChat-Setup.exe

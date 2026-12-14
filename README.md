@@ -15,3 +15,11 @@ https://github.com/adham206/phonechat-pc/releases):
 Each zip includes a README with run instructions. The macOS and Linux
 builds are plain programs (not installers) — unzip and run; macOS will
 ask you to allow it once since it isn't code-signed.
+
+## Building from source
+
+The Node.js source for the program lives in [`server/`](server/), and the
+Windows installer build inputs live in [`installer/`](installer/). See
+[`CLAUDE.md`](CLAUDE.md) for the full build/release process and architecture
+notes. The companion Android app is in
+[`adham206/phonechat-android`](https://github.com/adham206/phonechat-android).
